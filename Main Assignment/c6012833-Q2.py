@@ -1,4 +1,4 @@
-#imports synpy maths library into my script
+#imports sympy maths library into my script
 import sympy as sp
 
 #ensures python treats x as unknown value
