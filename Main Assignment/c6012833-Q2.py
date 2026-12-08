@@ -12,10 +12,11 @@ tolerance = 0.0000001
 
 while True:
 
-    x1 = x0 - f(x0)/df(x0)
+    x1 = x0 - f(x0)/dfdx(x0)
 
-    if (x1 - x0) < tolerance:
+    if abs(x1 - x0) < tolerance:
         break
+    x0 = x1
 
 print("The solution is", x1)
 
