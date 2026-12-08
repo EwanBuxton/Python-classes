@@ -29,7 +29,7 @@ for i in range (attempts):
         print("Unlucky! Try guessing lower")
 
 #Tells the user how many attempts they have left
-    print("Attempts remaining", attempts -1)
+    print("Attempts remaining", attempts -i-1)
 
 #Tells the user they have failed and gives them the correct number
 else:
