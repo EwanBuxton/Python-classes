@@ -6,6 +6,9 @@ f = sp.sin(x**2 + 3) = sp.exp(x) - 5*x**3 + 6*x**2 - 4
 
 dfdx = sp.diff(f,x)
 
+f = sp.lambdify(x,f)
+dfdx = sp.lambdify(x,dfdx)
+
 x0 = 0.5
 
 tolerance = 0.0000001
