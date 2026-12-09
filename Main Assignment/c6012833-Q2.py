@@ -5,7 +5,7 @@ import sympy as sp
 x = sp.Symbol("x")
 
 #creates the function im using and stores it as f
-f = sp.sin(x**2 + 3) = sp.exp(x) - 5*x**3 + 6*x**2 - 4
+f = sp.sin(x**2 + 3) - sp.exp(x) + 5*x**3 - 6*x**2 + 4
 
 #creates the derivative of the function im using and stores it as dfdx
 dfdx = sp.diff(f,x)
