@@ -21,3 +21,34 @@ print("The second derivative =", fsecond)
 
 fintegral = sp.integrate(f, (x, sp.pi, 2*sp.sqrt(10)))
 print("Integral with limits 2 root 10 and pi =", fintegral)
+
+
+A = data[:,1:6]
+
+print("Matrix A:")
+print(A)
+
+A4 = np.linalg.matrix_power(A,4)
+
+print("A to the power of 4 is:")
+print(A4)
+
+detA = np.linalg.det(A)
+
+print("Determinant of A is:")
+print(detA)
+
+Ainverse = np.linalg.inv(A)
+
+print("The inverse of A is:")
+print(Ainverse)
+
+eigenvalues = np.linalg.eigvals(A)
+
+print("The eigenvalues for A are:")
+print(eigenvalues)
+
+eigenvectors = np.linalg.eig(A)
+
+print("The eigenvectors for A are:")
+print(eigenvectors)
