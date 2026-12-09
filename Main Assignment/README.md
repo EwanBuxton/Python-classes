@@ -1,4 +1,3 @@
-
 #Coursework submission
 
 ##Assignment details
@@ -6,6 +5,7 @@
 My name is Ewan Buxton, student number c601283 and this is my programming coursework for the module Mathematical and Statistical Methods
 
 ##Submission files
+[c6012833-Q1.py](https://github.com/user-attachments/files/36109197/c6012833-Q1.py)
 [c6012833-Q3.py](https://github.com/user-attachments/files/36100854/c6012833-Q3.py)
 [c6012833-Q2.py](https://github.com/user-attachments/files/36100850/c6012833-Q2.py)
 [input.csv](https://github.com/user-attachments/files/36100858/input.csv)4,-4,-9,-7,0,7
