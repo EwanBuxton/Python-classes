@@ -2,7 +2,7 @@
 
 ##Assignment details
 
-My name is Ewan Buxton, student number c601283and this is my programming coursework for the module Mathematical and Statistical Methods
+My name is Ewan Buxton, student number c601283 and this is my programming coursework for the module Mathematical and Statistical Methods
 
 ##Submission files
 
