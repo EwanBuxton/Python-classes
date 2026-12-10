@@ -27,7 +27,7 @@ fsecond = sp.diff(f,x,2)
 print("The second derivative =", fsecond)
 
 #Integrates f with respect to x between the limits given
-fintegral = sp.integrate(f, (x, sp.pi, 2*sp.sqrt(10)))
+fintegral = sp.integrate(f, (x, sp.pi, 2*sp.sqrt(10))).evalf()
 print("Integral with limits 2 root 10 and pi =", fintegral)
 
 #Creates matrix A using data from input.csv
