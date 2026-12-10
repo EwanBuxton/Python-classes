@@ -13,7 +13,7 @@ print("Good luck!")
 #Gives the user 5 attempts
 attempts = 5
 for i in range (attempts):
-    guess= input("Choose a number: ")
+    guess= int(input("Choose a number: "))
     
 #Tells the user that if they guess the number then they win and the game finishes
     if guess==number:
